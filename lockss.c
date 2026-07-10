@@ -1,5 +1,5 @@
 #include<stdio.h>
 int main()
 {
-    printf("branch1");
-}
+
+    printf("branch1 & branch2");}
